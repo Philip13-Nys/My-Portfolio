@@ -2,7 +2,7 @@ import virtualityPreview from "./assets/virtuality-preview.png";
 import oracleCertificate from "./assets/oracle-java-fundamentals.png";
 import sapCertificate from "./assets/sap-global-bike-participation.png";
 import divingResortPreview from "./assets/diving-resort-preview.png";
-import awsAcademyBadge from "./assets/aws-academy-cloud-foundations.png";
+import awsAcademyCertificate from "./assets/aws-academy-cloud-foundations-certificate.png";
 
 export const profile = {
   name: "Philip Miguel",
@@ -121,7 +121,7 @@ export const certifications = [
     title: "AWS Academy Graduate - Cloud Foundations - Training Badge",
     issuer: "AWS Academy",
     year: "2026",
-    image: awsAcademyBadge,
+    image: awsAcademyCertificate,
     href: "https://www.credly.com/badges/2235e688-13a6-4e33-a18f-3fc1c5bddd6f/print",
     details: "20 hours · Issued December 12, 2026",
   },
