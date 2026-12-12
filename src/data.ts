@@ -109,6 +109,7 @@ export const certifications = [
     year: "2024",
     image: oracleCertificate,
     href: oracleCertificate,
+    credentialUrl: undefined,
   },
   {
     title: "S/4HANA Global Bike modules (SD, MM, PP, FI, CO)",
@@ -116,6 +117,7 @@ export const certifications = [
     year: "2025",
     image: sapCertificate,
     href: sapCertificate,
+    credentialUrl: undefined,
   },
   {
     title: "AWS Academy Graduate - Cloud Foundations - Training Badge",
@@ -124,5 +126,7 @@ export const certifications = [
     image: awsAcademyCertificate,
     href: awsAcademyCertificate,
     details: "20 hours · Issued December 12, 2026",
+    credentialUrl:
+      "https://www.credly.com/badges/2235e688-13a6-4e33-a18f-3fc1c5bddd6f/print",
   },
 ];

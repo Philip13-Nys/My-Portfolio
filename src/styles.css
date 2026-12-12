@@ -1117,6 +1117,17 @@ button {
   font-size: 7px;
   line-height: 1.4;
 }
+.award-credential-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 7px;
+  color: var(--accent);
+  font:
+    6px "Poppins",
+    sans-serif;
+  letter-spacing: 0.08em;
+}
 .award-arrow {
   margin-left: auto;
   color: var(--quiet);

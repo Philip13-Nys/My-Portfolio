@@ -1314,6 +1314,16 @@ function App() {
                         {cert.issuer} <i /> {cert.year}
                       </p>
                       {cert.details && <small>{cert.details}</small>}
+                      {cert.credentialUrl && (
+                        <a
+                          className="award-credential-link"
+                          href={cert.credentialUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          VIEW DIGITAL BADGE <ArrowUpRight size={10} />
+                        </a>
+                      )}
                     </div>
                     <ArrowUpRight className="award-arrow" size={15} />
                   </article>
