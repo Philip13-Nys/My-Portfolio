@@ -1110,6 +1110,13 @@ button {
   background: var(--accent);
   border-radius: 50%;
 }
+.award-copy small {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 7px;
+  line-height: 1.4;
+}
 .award-arrow {
   margin-left: auto;
   color: var(--quiet);

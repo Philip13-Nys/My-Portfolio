@@ -1272,7 +1272,7 @@ function App() {
                   .map((cert) => (
                     <a
                       className="award-collage-item"
-                      href={cert.image}
+                      href={cert.href ?? cert.image}
                       target="_blank"
                       rel="noreferrer"
                       key={cert.title}
@@ -1291,7 +1291,7 @@ function App() {
                     {cert.image && (
                       <a
                         className="award-preview"
-                        href={cert.image}
+                        href={cert.href ?? cert.image}
                         target="_blank"
                         rel="noreferrer"
                         aria-label={`View ${cert.title} certificate`}
@@ -1313,6 +1313,7 @@ function App() {
                       <p>
                         {cert.issuer} <i /> {cert.year}
                       </p>
+                      {cert.details && <small>{cert.details}</small>}
                     </div>
                     <ArrowUpRight className="award-arrow" size={15} />
                   </article>
