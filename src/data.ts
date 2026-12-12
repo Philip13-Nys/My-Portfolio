@@ -122,7 +122,7 @@ export const certifications = [
     issuer: "AWS Academy",
     year: "2026",
     image: awsAcademyCertificate,
-    href: "https://www.credly.com/badges/2235e688-13a6-4e33-a18f-3fc1c5bddd6f/print",
+    href: awsAcademyCertificate,
     details: "20 hours · Issued December 12, 2026",
   },
 ];
